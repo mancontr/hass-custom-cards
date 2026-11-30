@@ -1,3 +1,4 @@
+import './cards/announcement-card'
 import './cards/events-card'
 import './cards/shopping-list-card'
 import './cards/sprinklers-card'

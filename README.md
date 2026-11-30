@@ -15,6 +15,7 @@ We recommend using HACS:
 
 Check the details for each specific card:
 
+- [Announcement Card](./docs/announcement-card.md): Type a short message and announce it on a speaker or group
 - [Events Card](./docs/events-card.md): Show binary sensor activity without clutter
 - [Shopping List Card](./docs/shopping-list-card.md): A quick shopping list, always sorted, with search to re-add items in a click
 - [Sprinklers Card](./docs/sprinklers-card.md): Manage your EspHome Sprinklers system

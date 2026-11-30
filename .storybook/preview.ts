@@ -24,6 +24,7 @@ const THEMES: Record<string, Record<string, string>> = {
     "--primary-color": "#58a6ff",
     "--text-primary-color": "#ffffff",
     "--error-color": "#ef5350",
+    "--success-color": "#66bb6a",
     // HA's fixed toolbar height (sticky elements stay below it); there's no
     // toolbar here, so they should stick to the very top instead.
     "--header-height": "0px",
@@ -50,6 +51,7 @@ const THEMES: Record<string, Record<string, string>> = {
     "--primary-color": "#1a73e8",
     "--text-primary-color": "#ffffff",
     "--error-color": "#db4437",
+    "--success-color": "#43a047",
     // HA's fixed toolbar height (sticky elements stay below it); there's no
     // toolbar here, so they should stick to the very top instead.
     "--header-height": "0px",
