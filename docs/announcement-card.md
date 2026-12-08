@@ -1,6 +1,7 @@
 # Announcement Card
 
 A custom card to type a short message (like "Dogs inside?") and have it spoken out loud on a speaker or speaker group, using Home Assistant's [Text-to-speech](https://www.home-assistant.io/integrations/tts/) integration.
+It can also record a voice message and play it on the speakers, like a voice note in a messaging app.
 
 ![Screenshot of the custom card](./announcement-card.png)
 
@@ -40,4 +41,24 @@ When focusing the box, the suggested messages from the configuration show up rig
 so it can still be edited before sending. Typing narrows down the list to the suggestions containing the text,
 ignoring case and accents. Escape closes the list.
 
-Messages aren't stored anywhere, and the card needs no helper entities.
+Typed messages aren't stored anywhere, and the card needs no helper entities.
+
+## Voice messages
+
+![Screenshot of a recorded voice message, ready to be listened to and sent](./announcement-card-voice.png)
+
+With the box empty, the button shows a microphone instead. Tap it to start recording: the box shows the elapsed time,
+and the button turns into a red stop button to tap when done. Or hold it down instead, and recording stops as soon as you let go.
+Recording stops by itself after 30 seconds, and the cross in the box cancels it. Recordings shorter than a second are dropped.
+
+Once recorded, nothing is sent yet: the box lets you listen to the message first (play button and progress bar),
+or throw it away (trash can). Press the megaphone button to confirm and announce it. That button stays grey for a second
+after recording, with an hourglass, so a double tap on the stop button can't send it by mistake. As with typed messages,
+the button shows a check mark when it's sent, and an error if it fails, keeping the recording to try again.
+
+Voice messages need:
+
+- The `voice_message` integration, which receives the recording and stores it in Home Assistant's local media folder,
+  so it can be played on the speakers. Any user can send them, not only admins. The microphone button only shows up
+  when the integration is installed.
+- A secure (https) connection to Home Assistant, as browsers only allow the microphone there. The companion app works too.
