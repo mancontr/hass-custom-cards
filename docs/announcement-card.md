@@ -58,7 +58,8 @@ the button shows a check mark when it's sent, and an error if it fails, keeping 
 
 Voice messages need:
 
-- The `voice_message` integration, which receives the recording and stores it in Home Assistant's local media folder,
-  so it can be played on the speakers. Any user can send them, not only admins. The microphone button only shows up
-  when the integration is installed.
+- The [Voice Message](https://github.com/mancontr/voice_message) integration, which receives the recording and stores it
+  in Home Assistant's local media folder, so it can be played on the speakers. Any user can send them, not only admins.
+  The microphone button only shows up once the integration is loaded: installing it isn't enough, it also needs
+  `voice_message:` in your `configuration.yaml` (and a restart).
 - A secure (https) connection to Home Assistant, as browsers only allow the microphone there. The companion app works too.
